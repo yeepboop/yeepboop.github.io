@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-CNFKQPIi6uuVaa7avM6pW5gwVMK4K3ruMS1hdeVQ0No='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-S3zpq0J0IWm1GgxFFZSbHPjrqqit57g2P8ZbWvtbTqI='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#FFCE50">
 <title>Grocery list · Beelist</title>
@@ -111,7 +111,7 @@
   var sub = document.getElementById("sub");
   function update() {
     var n = Object.keys(done).length;
-    sub.textContent = (data.f ? "From " + data.f + ". " : "") + (n ? n + " of " + total + " got" : total + " things to get") + ". Tap to check off.";
+    sub.textContent = (data.f ? "From " + data.f + ". " : "") + (n ? n + " of " + total + " got" : total + (total === 1 ? " thing" : " things") + " to get") + ". Tap to check off.";
     send.disabled = n === 0;
     send.textContent = n ? "Send back (" + n + " got)" : "Send back";
   }
